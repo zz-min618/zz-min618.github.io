@@ -1,0 +1,35 @@
+/* 中文长文阅读体验 */
+.post-content {
+  line-height: 1.9;
+}
+
+.post-content p {
+  margin: 1em 0;
+}
+
+.post-content code {
+  font-size: 0.9em;
+}
+
+.post-content table {
+  display: block;
+  overflow-x: auto;
+}
+
+.post-content img {
+  border-radius: 6px;
+}
+
+/* 代码块横向滚动，避免长 payload 撑破页面 */
+.post-content pre {
+  overflow-x: auto;
+}
+
+/* 标题与正文的间距 */
+.post-content h2 {
+  margin-top: 2em;
+}
+
+.post-content h3 {
+  margin-top: 1.5em;
+}

@@ -1,0 +1,21 @@
+# Hugo output
+public/
+public-preview/
+resources/
+.hugo_build.lock
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.idea/
+.vscode/
+*.swp
+
+# Env
+.env
+
+# Obsidian
+.obsidian/

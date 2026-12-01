@@ -1,0 +1,117 @@
+baseURL = "https://zz-min618.github.io/"
+locale = "zh-CN"
+defaultContentLanguage = "zh-cn"
+title = "Web安全渗透学习笔记"
+theme = "PaperMod"
+enableRobotsTXT = true
+enableEmoji = true
+hasCJKLanguage = true
+
+[pagination]
+  pagerSize = 10
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+  section = ["HTML", "RSS"]
+
+[markup]
+  [markup.goldmark.renderer]
+    unsafe = true
+  [markup.highlight]
+    noClasses = false
+    lineNos = false
+    codeFences = true
+  [markup.tableOfContents]
+    startLevel = 2
+    endLevel = 3
+
+[taxonomies]
+  tag = "tags"
+  category = "categories"
+
+[params]
+  env = "production"
+  description = "Web 安全、渗透测试、靶场与 CTF 学习笔记"
+  author = "ZC"
+  defaultTheme = "auto"
+  ShowReadingTime = true
+  ShowShareButtons = true
+  ShowCodeCopyButtons = true
+  ShowToc = true
+  TocOpen = false
+  ShowBreadCrumbs = true
+  ShowPostNavLinks = true
+  ShowWordCount = true
+  ShowRssButtonInSectionTermList = true
+  ShowFullTextinRSS = true
+  ShowLastMod = true
+  DateFormat = "2006-01-02"
+
+  [params.homeInfoParams]
+    Title = "Web安全渗透学习笔记"
+    Content = "记录 Web 安全、渗透测试、靶场与 CTF 的学习过程。"
+
+  [[params.socialIcons]]
+    name = "github"
+    url = "https://github.com/zz-min618"
+
+  [[params.socialIcons]]
+    name = "rss"
+    url = "/index.xml"
+
+  [params.assets]
+    favicon = "/favicon.svg"
+    favicon16x16 = "/favicon.svg"
+    favicon32x32 = "/favicon.svg"
+    apple_touch_icon = "/favicon.svg"
+
+  [params.editPost]
+    URL = "https://github.com/zz-min618/zz-min618.github.io/edit/main/content/"
+    Text = "编辑此页"
+    Appendum = ""
+
+  [params.profileMode]
+    enabled = false
+
+[[menu.main]]
+  identifier = "home"
+  name = "主页"
+  url = "/"
+  weight = 10
+
+[[menu.main]]
+  identifier = "posts"
+  name = "文章"
+  url = "/posts/"
+  weight = 20
+
+[[menu.main]]
+  identifier = "archives"
+  name = "归档"
+  url = "/archives/"
+  weight = 30
+
+[[menu.main]]
+  identifier = "tags"
+  name = "标签"
+  url = "/tags/"
+  weight = 40
+
+[[menu.main]]
+  identifier = "categories"
+  name = "分类"
+  url = "/categories/"
+  weight = 50
+
+[[menu.main]]
+  identifier = "search"
+  name = "搜索"
+  url = "/search/"
+  weight = 60
+
+[[menu.main]]
+  identifier = "about"
+  name = "关于"
+  url = "/about/"
+  weight = 70
+
