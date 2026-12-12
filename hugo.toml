@@ -1,7 +1,7 @@
 baseURL = "https://zz-min618.github.io/"
 locale = "zh-CN"
 defaultContentLanguage = "zh-cn"
-title = "Web安全渗透学习笔记"
+title = "Web安全学习笔记"
 theme = "PaperMod"
 enableRobotsTXT = true
 enableEmoji = true
