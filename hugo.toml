@@ -48,7 +48,7 @@ hasCJKLanguage = true
   DateFormat = "2006-01-02"
 
   [params.homeInfoParams]
-    Title = "Web安全渗透学习笔记"
+    Title = "Web安全学习笔记"
     Content = "记录 Web 安全、渗透测试、靶场与 CTF 的学习过程。"
 
   [[params.socialIcons]]
