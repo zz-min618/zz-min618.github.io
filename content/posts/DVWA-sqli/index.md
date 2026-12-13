@@ -1,10 +1,13 @@
 ---
-title: "SQL注入-DVWA靶场教程"
+title: SQL注入-DVWA靶场教程
 date: 2026-12-13
-draft: true
-tags: ["DVWA靶场SQL注入", "Web安全"]
-categories: ["DVWA靶场"]
-description: "DVWA靶场基础sql注入、盲注。"
+draft: false
+tags:
+  - DVWA靶场SQL注入
+  - Web安全
+categories:
+  - DVWA靶场
+description: DVWA靶场基础sql注入、盲注。
 ---
 
 > 以 DVWA 的 SQL Injection / SQL Injection (Blind) 两个模块为例，从源码审计到手工注入完整走一遍，覆盖 Low / Medium / High / Impossible 四个级别。

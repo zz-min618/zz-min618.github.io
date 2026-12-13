@@ -1,10 +1,13 @@
 ---
-title: "SQL注入入门基础"
+title: SQL注入入门基础
 date: 2026-12-13
-draft: true
-tags: ["SQL注入基础知识", "Web安全"]
-categories: ["靶场"]
-description: "SQL注入前置基础知识，SQL注入概念。"
+draft: false
+tags:
+  - SQL注入基础知识
+  - Web安全
+categories:
+  - 靶场
+description: SQL注入前置基础知识，SQL注入概念。
 ---
 
 > 从SQL注入原理讲到五种常见注入类型的完整利用链，对SQL注入建立一个印象，了解一下基础知识，为后面打靶场、做题打下基础。
