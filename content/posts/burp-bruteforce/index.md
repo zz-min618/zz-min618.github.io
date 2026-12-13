@@ -1,10 +1,14 @@
 ---
-title: "Burp Suite 暴力破解：四种爆破模式与 DVWA 实战"
+title: Burp Suite 暴力破解：四种爆破模式与 DVWA 实战
 date: 2026-12-13
-draft: true
-tags: ["Burp Suite", "暴力破解", "Intruder"]
-categories: ["工具"]
-description: "Sniper/Battering ram/Pitchfork/Cluster bomb 四种模式的差别，以及 DVWA Brute Force 四级实战。"
+draft: false
+tags:
+  - Burp Suite
+  - 暴力破解
+  - Intruder
+categories:
+  - 工具
+description: Sniper/Battering ram/Pitchfork/Cluster bomb 四种模式的差别，以及 DVWA Brute Force 四级实战。
 ---
 
 > 本文仅用于授权靶场、教学与自身安全建设，请勿对未授权目标使用。
